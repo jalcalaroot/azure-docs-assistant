@@ -7,7 +7,7 @@
 module "role_assignments" {
   #checkov:skip=CKV_TF_1:pinned por version semver del Terraform Registry, no un git tag.
   source  = "Azure/avm-res-authorization-roleassignment/azurerm"
-  version = "0.3.1"
+  version = "0.3.2"
 
   enable_telemetry = false
 
